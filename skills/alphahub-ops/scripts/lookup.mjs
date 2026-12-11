@@ -164,10 +164,15 @@ function resolvePreset(codeRaw) {
         (proj.slug === 'vinhomes-sai-gon-park' && z.name === 'IVY PARK' && /^AS/i.test(block));
       if (!matched) continue;
       let preset = z.defaultPosterPreset || (z.posterPresets && z.posterPresets[0]) || null;
-      for (const ov of z.posterPresetOverrides || []) {
-        if (ov.blockPrefix.some((p) => block.startsWith(p))) {
-          preset = ov.preset;
-          break;
+      const asNumMatch = /^AS(\d+)/i.exec(block);
+      if (proj.slug === 'vinhomes-sai-gon-park' && z.name === 'IVY PARK' && asNumMatch && Number(asNumMatch[1]) >= 72) {
+        preset = 'AS72+ · IVY PARK';
+      } else {
+        for (const ov of z.posterPresetOverrides || []) {
+          if (ov.blockPrefix.some((p) => block.startsWith(p))) {
+            preset = ov.preset;
+            break;
+          }
         }
       }
       return {

@@ -137,8 +137,8 @@
       "developer": "Vinhomes",
       "location": "Hóc Môn, TP.HCM",
       "scale": "1.080 ha",
-      "unitCount": 63,
-      "availableCount": 52,
+      "unitCount": 68,
+      "availableCount": 57,
       "zones": [
         {
           "name": "GLOBAL PARK",
@@ -154,10 +154,10 @@
           "defaultHandover": "Giãn xây",
           "defaultPosterPreset": "PHÂN KHU AS48-56 · IVY PARK (mặc định)",
           "posterPresetOverrides": [
-            { "blockPrefix": ["AS72", "AS73", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"], "preset": "AS72+ · IVY PARK" }
+            { "blockPrefix": ["AS72", "AS73", "AS74", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"], "preset": "AS72+ · IVY PARK" }
           ],
           "defaultPolicy": "CSBH Giãn xây HĐCN V06 – từ 19/11/2026",
-          "blocks": ["AS47", "AS48", "AS48A", "AS50", "AS51", "AS52", "AS52A", "AS54", "AS55", "AS56", "AS60", "AS61", "AS62", "AS63", "AS65", "AS69", "AS71", "AS72", "AS73", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"]
+          "blocks": ["AS47", "AS48", "AS48A", "AS50", "AS51", "AS52", "AS52A", "AS54", "AS55", "AS56", "AS60", "AS61", "AS62", "AS63", "AS65", "AS69", "AS71", "AS72", "AS73", "AS74", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"]
         }
       ],
       "productTypes": ["Căn hộ", "Liên kế / nhà phố", "Shophouse", "Biệt thự"],
