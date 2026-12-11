@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T16:57:00+07:00",
+  "adminBaseUrl": "https://admin.alphahub.vn",
+  "apiBaseUrl": "https://api.alphahub.vn",
+  "clientBaseUrl": "https://alphahub.vn",
+  "routes": {
+    "projectsList": "/",
+    "projectDetail": "/du-an/:projectId",
+    "propStudio": "/studio?projectId=:projectId",
+    "unitCreate": "/studio/moi?projectId=:projectId",
+    "unitBatchImport": "/studio/nhap",
+    "unitCustomFields": "/studio/bo-truong?projectId=:projectId",
+    "unitDetail": "/studio/:unitId",
+    "unitPoster": "/studio/:unitId?step=2",
+    "csStudio": "/cs-studio",
+    "mbStudio": "/mb-studio?projectId=:projectId",
+    "vrStudio": "/vr-studio?projectId=:projectId",
+    "baskets": "/gio-hang",
+    "sheetSync": "/dong-bo-gio-hang",
+    "quickCreate": "/tao-nhanh",
+    "mediaLibrary": "/media"
+  },
+  "observedApiEndpoints": [
+    "GET /admin/projects",
+    "GET /admin/projects/:projectId",
+    "GET /admin/projects/:projectId/unit-fields",
+    "GET /admin/projects/:projectId/poster-templates?zoneId=:zoneId",
+    "GET /admin/sales-policies/options?projectId=:projectId",
+    "GET /admin/prop-units/:unitId",
+    "PUT /admin/units/:unitId/poster",
+    "GET /units/:unitId/ptg-studio",
+    "GET /units/:unitId/plan-crop",
+    "GET /admin/baskets",
+    "GET /admin/sheet-sync",
+    "GET /admin/quick-create/runs?projectId=:projectId",
+    "GET /admin/ptg-gaps",
+    "GET /admin/sale-documents"
+  ],
+  "luanCrawlerSources": [
+    {
+      "sourceId": 8,
+      "name": "Alpha Hub",
+      "kind": "Alpha Hub · Studio",
+      "url": "https://alphahub.vn/quy-can",
+      "intervalMin": 15,
+      "rowCount": 134,
+      "covers": ["Vinhomes Sài Gòn Park", "Vinhomes Green Paradise Cần Giờ"]
+    },
+    {
+      "sourceId": 5,
+      "name": "GH SGP - Alpha (Độc quyền)",
+      "kind": "Google Sheets · CSV",
+      "spreadsheetId": "1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE",
+      "gid": "1945361180",
+      "tabName": "VSP_Giỏ hàng độc quyền",
+      "url": "https://docs.google.com/spreadsheets/d/1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE/edit?gid=1945361180",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE/export?format=csv&gid=1945361180",
+      "projectId": "cmujsiiay026apmzb5kyw5nwl",
+      "targetBasket": "Giỏ hàng Alpha Real",
+      "intervalMin": 15,
+      "rowCount": 42
+    },
+    {
+      "sourceId": 9,
+      "name": "GH SGP - Alpha (Lock chung)",
+      "kind": "Google Sheets · CSV",
+      "spreadsheetId": "1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE",
+      "gid": "145052586",
+      "tabName": "Giỏ hàng lock chung_07.12",
+      "url": "https://docs.google.com/spreadsheets/d/1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE/edit?gid=145052586",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE/export?format=csv&gid=145052586",
+      "projectId": "cmujsiiay026apmzb5kyw5nwl",
+      "targetBasket": "Giỏ hàng tổng",
+      "intervalMin": 15,
+      "rowCount": 14
+    },
+    {
+      "sourceId": 7,
+      "name": "GH VGP Alpha",
+      "kind": "Google Sheets · CSV",
+      "spreadsheetId": "1sac91VKGEoLYUQ9Kvo2WUwezIwA3PQ7cUiCmqqld4e0",
+      "gid": "825861641",
+      "tabName": "GH ĐỘC QUYỀN",
+      "url": "https://docs.google.com/spreadsheets/d/1sac91VKGEoLYUQ9Kvo2WUwezIwA3PQ7cUiCmqqld4e0/edit?gid=825861641",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/1sac91VKGEoLYUQ9Kvo2WUwezIwA3PQ7cUiCmqqld4e0/export?format=csv&gid=825861641",
+      "projectId": "cmtwqqq0f0000pmk83nietrjw",
+      "targetBasket": "Giỏ hàng Alpha Real",
+      "intervalMin": 15,
+      "rowCount": 25
+    }
+  ],
+  "sheetSyncConfigs": [
+    {
+      "projectId": "cmujsiiay026apmzb5kyw5nwl",
+      "projectName": "Vinhomes Sài Gòn Park",
+      "agency": "Alpha Hub",
+      "sheetTitle": "GH SGP - Alpha",
+      "spreadsheetId": "1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE",
+      "sheetUrl": "https://docs.google.com/spreadsheets/d/1etFv64ZE5Ss666G2Y0Zwqf52tEmdNoTRbDMP113ZauE/edit?gid=1945361180#gid=1945361180",
+      "autoScan": "every 30 min (07:00-22:00)",
+      "tabs": [
+        { "name": "VSP_Giỏ hàng độc quyền", "gid": "1945361180", "unitsRead": 42, "targetBasket": "Giỏ hàng Alpha Real" },
+        { "name": "Giỏ hàng lock chung_07.12", "gid": "145052586", "unitsRead": 14, "targetBasket": "Giỏ hàng tổng" },
+        { "name": "DS Quỹ căn Về Ở Sớm", "gid": "1306791789", "note": "supplemental early-handover list for units in other tabs" }
+      ]
+    },
+    {
+      "projectId": "cmtwqqq0f0000pmk83nietrjw",
+      "projectName": "Vinhomes Green Paradise Cần Giờ",
+      "agency": "Alpha Hub",
+      "sheetTitle": "GIỎ HÀNG VINHOMES CẦN GIỜ",
+      "spreadsheetId": "1sac91VKGEoLYUQ9Kvo2WUwezIwA3PQ7cUiCmqqld4e0",
+      "sheetUrl": "https://docs.google.com/spreadsheets/d/1sac91VKGEoLYUQ9Kvo2WUwezIwA3PQ7cUiCmqqld4e0/edit?gid=0#gid=0",
+      "autoScan": "every 30 min (07:00-22:00)",
+      "tabs": [
+        { "name": "GH ĐỘC QUYỀN", "gid": "825861641", "unitsRead": 24, "targetBasket": "Giỏ hàng Alpha Real" },
+        { "name": "GH LOCK CHUNG", "unitsRead": 30, "targetBasket": "Giỏ hàng tổng" },
+        { "name": "GH LOCK CHUNG VIP", "unitsRead": 14, "published": 13, "pendingPrice": 1, "targetBasket": "Giỏ hàng tổng" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "cmujsiiay026apmzb5kyw5nwl",
+      "name": "Vinhomes Sài Gòn Park",
+      "aliases": ["sgp", "vsp", "saigon park", "sài gòn park", "vinhomes saigon park", "vinhomes sài gòn park"],
+      "slug": "vinhomes-sai-gon-park",
+      "vhubProjectId": "vinhomes-sai-gon-park",
+      "clientUrl": "https://alphahub.vn/du-an/vinhomes-sai-gon-park",
+      "studioUrl": "https://admin.alphahub.vn/studio?projectId=cmujsiiay026apmzb5kyw5nwl",
+      "createUnitUrl": "https://admin.alphahub.vn/studio/moi?projectId=cmujsiiay026apmzb5kyw5nwl",
+      "mbStudioUrl": "https://admin.alphahub.vn/mb-studio?projectId=cmujsiiay026apmzb5kyw5nwl",
+      "status": "Đang bán",
+      "visibility": "Hiện",
+      "category": "Thấp tầng",
+      "developer": "Vinhomes",
+      "location": "Hóc Môn, TP.HCM",
+      "scale": "1.080 ha",
+      "unitCount": 63,
+      "availableCount": 52,
+      "zones": [
+        {
+          "name": "GLOBAL PARK",
+          "sheetZoneAlias": "CV Quốc tế",
+          "defaultHandover": "Xây thô",
+          "defaultPosterPreset": "PHÂN KHU TL · IVY PARK",
+          "defaultPolicy": "CSBH quỹ căn Thô và Hoàn thiện — HĐCN (F1) — VSP V07 19/11/2026 – từ 19/11/2026",
+          "blocks": ["TL", "TL1", "TL2", "TL3", "TL3A", "TL5", "TL6", "TL7", "TL8", "TL9", "TL10", "TL11", "TL12", "TL12A", "TL14", "TL15", "TL30", "TL31", "TL32", "TL33", "TL35", "TL36", "TL37", "TL38", "ĐLCV1", "ĐLCV2"]
+        },
+        {
+          "name": "IVY PARK",
+          "sheetZoneAlias": "CV TRI THỨC 1",
+          "defaultHandover": "Giãn xây",
+          "defaultPosterPreset": "PHÂN KHU AS48-56 · IVY PARK (mặc định)",
+          "posterPresetOverrides": [
+            { "blockPrefix": ["AS72", "AS73", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"], "preset": "AS72+ · IVY PARK" }
+          ],
+          "defaultPolicy": "CSBH Giãn xây HĐCN V06 – từ 19/11/2026",
+          "blocks": ["AS47", "AS48", "AS48A", "AS50", "AS51", "AS52", "AS52A", "AS54", "AS55", "AS56", "AS60", "AS61", "AS62", "AS63", "AS65", "AS69", "AS71", "AS72", "AS73", "AS75", "AS79", "AS80", "AS82", "AS83", "AS84", "AS85", "AS86"]
+        }
+      ],
+      "productTypes": ["Căn hộ", "Liên kế / nhà phố", "Shophouse", "Biệt thự"],
+      "posterProductTypeLabel": "Liền kề",
+      "handoverLabels": ["Chưa chọn", "Xây thô", "Thô", "Hoàn thiện", "Giãn xây"],
+      "fundSources": ["CĐT", "F1", "CĐT -> F1", "Regal", "Neverland", "Nobleland", "Emerald", "Danh thủ_VPB"],
+      "statusTags": ["Thường", "10%", "5%", "Đang làm rõ", "Về ở sớm"],
+      "posterPresets": [
+        "PHÂN KHU AS48-56 · IVY PARK (mặc định)",
+        "AS72+ · IVY PARK",
+        "IVY PARK · IVY PARK",
+        "PHÂN KHU TL · IVY PARK"
+      ],
+      "activePolicies": [
+        { "name": "CSBH Giãn xây HĐCN V06 – từ 19/11/2026", "version": "v12", "default": true, "assignedUnits": 40 },
+        { "name": "CSBH quỹ căn Thô và Hoàn thiện — HĐCN (F1) — VSP V07 19/11/2026 – từ 19/11/2026", "version": "v10", "default": false, "assignedUnits": 23 },
+        { "name": "CSBH Thô & Hoàn thiện V12 – từ 19/11/2026", "version": "v8", "default": false, "assignedUnits": 0 },
+        { "name": "CSBH Giãn xây CĐT V13 – từ 19/11/2026", "version": "v11", "default": false, "assignedUnits": 0 }
+      ],
+      "baskets": [
+        { "id": "c8bci3fv7qhcgwdp88ktywy69", "name": "Giỏ hàng tổng", "scope": "Toàn bộ căn dự án", "open": true },
+        { "id": "cmx4z3ak7004ndq6ux0z33r4d", "name": "Giỏ hàng Alpha Real", "scope": "48 căn chọn", "open": true }
+      ]
+    },
+    {
+      "projectId": "cmtwqqq0f0000pmk83nietrjw",
+      "name": "Vinhomes Green Paradise Cần Giờ",
+      "aliases": ["vgp", "cần giờ", "can gio", "green paradise", "vinhomes cần giờ", "vinhomes green paradise"],
+      "slug": "vinhomes-green-paradise-can-gio",
+      "vhubProjectId": "vinhomes-green-paradise",
+      "clientUrl": "https://alphahub.vn/du-an/vinhomes-green-paradise-can-gio",
+      "studioUrl": "https://admin.alphahub.vn/studio?projectId=cmtwqqq0f0000pmk83nietrjw",
+      "createUnitUrl": "https://admin.alphahub.vn/studio/moi?projectId=cmtwqqq0f0000pmk83nietrjw",
+      "mbStudioUrl": "https://admin.alphahub.vn/mb-studio?projectId=cmtwqqq0f0000pmk83nietrjw",
+      "status": "Đang bán",
+      "visibility": "Hiện",
+      "category": "Thấp tầng",
+      "developer": "Vinhomes",
+      "location": "Cần Giờ, TP.HCM",
+      "scale": "2.870 ha",
+      "unitCount": 71,
+      "availableCount": 66,
+      "lockedCount": 3,
+      "zones": [
+        {
+          "name": "Vịnh Tiên",
+          "blocks": ["SX2", "SX3", "SX4", "SX5", "SX6", "SX8", "SX9", "SX10", "SX11", "SX28", "SX28A", "SX29", "SX30", "SX31", "SX32", "TL", "VT", "VT39", "VT40", "VT41", "VT45", "VT47", "VT47A", "VT48", "VT52", "VT56", "VT57"],
+          "posterPresets": ["KHU SX · Vịnh Tiên", "SX2-SX6 VT · Vịnh Tiên", "VT KHU A · Vịnh Tiên"]
+        },
+        {
+          "name": "Vịnh Ngọc",
+          "blocksSample": ["AS", "AS10", "AS11", "AS12", "AS13", "AS14", "AS20", "AS21", "AS23", "AS24", "AS25", "AS25A", "AS26"],
+          "posterPresets": ["ĐL KHU B · Vịnh Ngọc", "LK VINH NGOC · Vịnh Ngọc", "SONG LẬP KHU B VINH NGOC · Vịnh Ngọc", "VINH NGOC · Vịnh Ngọc"]
+        }
+      ],
+      "productTypes": ["Căn hộ", "Liên kế / nhà phố", "Shophouse", "Biệt thự"],
+      "handoverLabels": ["Chưa chọn", "Thô có thang", "Thô không thang", "Thô", "Hoàn thiện Tầng 1", "Giãn xây"],
+      "fundSources": ["HĐMB-VPB", "Danh Thủ-VPB", "Danh Thủ-TPB", "Newland-VPB", "Newland", "Hoàng Long", "Ngọc Quý", "NSPN", "Biocare-LPB", "Hoàng Vân", "An Hưng", "MTR1"],
+      "lockCategories": ["Giỏ lock chung VIP", "Giỏ lock chung"],
+      "posterPresets": [
+        "KHU SX · Vịnh Tiên",
+        "SX2-SX6 VT · Vịnh Tiên",
+        "VT KHU A · Vịnh Tiên",
+        "ĐL KHU B · Vịnh Ngọc",
+        "LK VINH NGOC · Vịnh Ngọc",
+        "SONG LẬP KHU B VINH NGOC · Vịnh Ngọc",
+        "VINH NGOC · Vịnh Ngọc"
+      ],
+      "activePolicies": [
+        { "name": "CSBH HĐCN (nhận chuyển nhượng từ NĐT) — Vinhomes Green Paradise V18 01/12/2026 – từ 01/12/2026", "version": "v42", "default": true, "assignedUnits": 46 },
+        { "name": "CSBH VIP2 — HĐCN khu Vịnh Tiên — Vinhomes Green Paradise V07 01/12/2026 – từ 01/12/2026", "version": "v44", "default": false, "assignedUnits": 12 },
+        { "name": "CSBH HĐMB (CĐT bán trực tiếp) khu Vịnh Tiên — Vinhomes Green Paradise V08 01/12/2026 – từ 01/12/2026", "version": "v45", "default": false, "assignedUnits": 11 }
+      ],
+      "baskets": [
+        { "id": "cycwzyw3iwr7491mo8dlvzosi", "name": "Giỏ hàng tổng", "scope": "Toàn bộ căn dự án", "open": true },
+        { "id": "cmx4z3b0k008vdq6u6sl1irlw", "name": "Giỏ hàng Alpha Real", "scope": "25 căn chọn", "open": true }
+      ]
+    },
+    {
+      "projectId": "cmujsifqw013tpmzb1nhr6kk5",
+      "name": "Vinhomes Grand Park",
+      "aliases": ["grand park", "vinhomes grand park", "q9", "quận 9", "beverly"],
+      "slug": "vinhomes-grand-park",
+      "vhubProjectId": "vinhomes-grand-park",
+      "clientUrl": "https://alphahub.vn/du-an/vinhomes-grand-park",
+      "studioUrl": "https://admin.alphahub.vn/studio?projectId=cmujsifqw013tpmzb1nhr6kk5",
+      "createUnitUrl": "https://admin.alphahub.vn/studio/moi?projectId=cmujsifqw013tpmzb1nhr6kk5",
+      "mbStudioUrl": "https://admin.alphahub.vn/mb-studio?projectId=cmujsifqw013tpmzb1nhr6kk5",
+      "status": "Đang bán",
+      "visibility": "Đang ẩn",
+      "category": "Cao tầng",
+      "developer": "Vinhomes",
+      "location": "TP Thủ Đức, TP.HCM",
+      "scale": "271 ha",
+      "unitCount": 24,
+      "availableCount": 0,
+      "zones": [
+        { "name": "Beverly", "blockCount": 46, "unitCount": 24 },
+        { "name": "Glory Heights", "blockCount": 20, "unitCount": 0 },
+        { "name": "Origami", "blockCount": 2, "unitCount": 0 },
+        { "name": "Rainbow", "blockCount": 3, "unitCount": 0 },
+        { "name": "SOLARI_OASIS", "blockCount": 31, "unitCount": 0 },
+        { "name": "SOLARI_TROPICAL", "blockCount": 62, "unitCount": 0 },
+        { "name": "The Opus One", "blockCount": 60, "unitCount": 0 }
+      ],
+      "productTypes": ["Căn hộ", "Liên kế / nhà phố", "Shophouse", "Biệt thự"],
+      "handoverLabels": ["Chưa chọn", "Thô", "Hoàn thiện", "Giãn xây"],
+      "posterPresets": [],
+      "activePolicies": [],
+      "baskets": []
+    }
+  ]
+}
