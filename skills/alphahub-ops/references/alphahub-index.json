@@ -198,14 +198,16 @@
       "developer": "Vinhomes",
       "location": "Cần Giờ, TP.HCM",
       "scale": "2.870 ha",
-      "unitCount": 71,
-      "availableCount": 66,
+      "unitCount": 81,
+      "availableCount": 76,
       "lockedCount": 3,
       "zones": [
         {
           "name": "Vịnh Tiên",
+          "defaultHandover": "Thô có thang",
+          "posterProductTypeLabel": "LK",
           "blocks": ["SX2", "SX3", "SX4", "SX5", "SX6", "SX8", "SX9", "SX10", "SX11", "SX28", "SX28A", "SX29", "SX30", "SX31", "SX32", "TL", "VT", "VT39", "VT40", "VT41", "VT45", "VT47", "VT47A", "VT48", "VT52", "VT56", "VT57"],
-          "posterPresets": ["KHU SX · Vịnh Tiên", "SX2-SX6 VT · Vịnh Tiên", "VT KHU A · Vịnh Tiên"]
+          "posterPresets": ["SX2-SX6 VT · Vịnh Tiên", "KHU SX · Vịnh Tiên", "VT KHU A · Vịnh Tiên"]
         },
         {
           "name": "Vịnh Ngọc",

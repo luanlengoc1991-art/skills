@@ -165,8 +165,13 @@ function resolvePreset(codeRaw) {
       if (!matched) continue;
       let preset = z.defaultPosterPreset || (z.posterPresets && z.posterPresets[0]) || null;
       const asNumMatch = /^AS(\d+)/i.exec(block);
+      const sxNumMatch = /^SX(\d+)/i.exec(block);
       if (proj.slug === 'vinhomes-sai-gon-park' && z.name === 'IVY PARK' && asNumMatch && Number(asNumMatch[1]) >= 72) {
         preset = 'AS72+ · IVY PARK';
+      } else if (proj.slug === 'vinhomes-green-paradise-can-gio' && z.name === 'Vịnh Tiên') {
+        if (sxNumMatch && Number(sxNumMatch[1]) >= 2 && Number(sxNumMatch[1]) <= 6) preset = 'SX2-SX6 VT · Vịnh Tiên';
+        else if (sxNumMatch) preset = 'KHU SX · Vịnh Tiên';
+        else if (/^VT/i.test(block)) preset = 'VT KHU A · Vịnh Tiên';
       } else {
         for (const ov of z.posterPresetOverrides || []) {
           if (ov.blockPrefix.some((p) => block.startsWith(p))) {
@@ -184,7 +189,7 @@ function resolvePreset(codeRaw) {
         createUnitUrl: proj.createUnitUrl,
         zone: z.name,
         handoverDefault: z.defaultHandover || null,
-        posterProductType: proj.posterProductTypeLabel || 'Liền kề',
+        posterProductType: z.posterProductTypeLabel || proj.posterProductTypeLabel || 'Liền kề',
         posterPreset: preset,
         policyDefault: z.defaultPolicy || (proj.activePolicies?.[0]?.name ?? null),
       };
