@@ -71,7 +71,7 @@ When the user sends a list of unit codes (e.g. `"TL36-53, TL7-25, AS80-22..."` o
 | Project | `projectId` | Prop Stu URL | Create Unit URL | Units |
 | :--- | :--- | :--- | :--- | :--- |
 | **Vinhomes Sài Gòn Park** (`SGP` / `VSP`) | `cmujsiiay026apmzb5kyw5nwl` | `https://admin.alphahub.vn/studio?projectId=cmujsiiay026apmzb5kyw5nwl` | `https://admin.alphahub.vn/studio/moi?projectId=cmujsiiay026apmzb5kyw5nwl` | 73 |
-| **Vinhomes Green Paradise Cần Giờ** (`VGP`) | `cmtwqqq0f0000pmk83nietrjw` | `https://admin.alphahub.vn/studio?projectId=cmtwqqq0f0000pmk83nietrjw` | `https://admin.alphahub.vn/studio/moi?projectId=cmtwqqq0f0000pmk83nietrjw` | 81 |
+| **Vinhomes Green Paradise Cần Giờ** (`VGP`) | `cmtwqqq0f0000pmk83nietrjw` | `https://admin.alphahub.vn/studio?projectId=cmtwqqq0f0000pmk83nietrjw` | `https://admin.alphahub.vn/studio/moi?projectId=cmtwqqq0f0000pmk83nietrjw` | 83 |
 | **Vinhomes Grand Park** | `cmujsifqw013tpmzb1nhr6kk5` | `https://admin.alphahub.vn/studio?projectId=cmujsifqw013tpmzb1nhr6kk5` | `https://admin.alphahub.vn/studio/moi?projectId=cmujsifqw013tpmzb1nhr6kk5` | 24 |
 
 Other key admin routes (`https://admin.alphahub.vn`):
